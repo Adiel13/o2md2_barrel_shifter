@@ -1,0 +1,14 @@
+../Core/Src/PQCgenKAT_kem.c:41:20:rng_seed_auto	24	static
+../Core/Src/PQCgenKAT_kem.c:47:24:splitmix64	64	static
+../Core/Src/PQCgenKAT_kem.c:60:24:dwt_now	4	static
+../Core/Src/PQCgenKAT_kem.c:72:20:barriers	4	static,ignoring_inline_asm
+../Core/Src/PQCgenKAT_kem.c:76:24:cycles_to_us	64	static
+../Core/Src/PQCgenKAT_kem.c:81:6:bench_store_sample	24	static
+../Core/Src/PQCgenKAT_kem.c:90:17:xorshift64	56	static
+../Core/Src/PQCgenKAT_kem.c:99:6:expand_seed	104	static
+../Core/Src/PQCgenKAT_kem.c:111:13:find_marker	24	static
+../Core/Src/PQCgenKAT_kem.c:116:5:read_seed_bytes	40	static
+../Core/Src/PQCgenKAT_kem.c:132:20:get_nanos	16	static
+../Core/Src/PQCgenKAT_kem.c:136:6:print_result	32	static
+../Core/Src/PQCgenKAT_kem.c:144:6:init_parameters	32	static
+../Core/Src/PQCgenKAT_kem.c:179:5:main2	728	static

@@ -1,0 +1,5 @@
+../Core/Src/common_defs.c:9:9:complex_mul	1
+../Core/Src/common_defs.c:20:9:complex_add	1
+../Core/Src/common_defs.c:31:9:complex_sub	1
+../Core/Src/common_defs.c:49:6:test	1
+../Core/Src/common_defs.c:54:6:poly_mul	3

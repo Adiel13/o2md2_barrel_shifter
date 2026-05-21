@@ -1,0 +1,8 @@
+../Core/Src/recursive_fft.c:8:6:recursive_fft	104	static
+../Core/Src/recursive_fft.c:87:24:fadd	48	static
+../Core/Src/recursive_fft.c:88:24:fsub	48	static
+../Core/Src/recursive_fft.c:89:24:fmul	48	static
+../Core/Src/recursive_fft.c:94:13:bit_reverse	40	static
+../Core/Src/recursive_fft.c:107:13:fft_iter	96	static
+../Core/Src/recursive_fft.c:137:12:next_pow2	24	static
+../Core/Src/recursive_fft.c:147:6:ConvolutionFFT_M4	136	static
